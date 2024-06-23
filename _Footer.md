@@ -6,5 +6,7 @@ Put this code on Python to play.
 
 Key controls:
 **w** or **up** - Jump
+
 **a** or **left** - Move one pixel left
+
 **d** or **right** - Move one pixel right
