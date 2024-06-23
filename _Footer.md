@@ -10,3 +10,8 @@ Key controls:
 **a** or **left** - Move one pixel left
 
 **d** or **right** - Move one pixel right
+
+**How do I break and place blocks???**
+**bab** - Break a block. Then you have to enter the coordinates of which block you want to break.
+
+**pab** - Place a block. Then you have to enter the coordinates of which block you want to place and what type you want to place.
