@@ -16,3 +16,5 @@ Key controls:
 **bab** or **break a block** - Break a block. Then you have to enter the coordinates of which block you want to break.
 
 **pab** or **place a block** - Place a block. Then you have to enter the coordinates of which block you want to place and what type you want to place.
+
+![Minecraft](https://github.com/Wax01-Wax01/Minecraft/assets/171621651/73955293-1721-4731-bc62-25789dcab046)
