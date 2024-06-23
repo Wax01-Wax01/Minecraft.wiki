@@ -13,6 +13,6 @@ Key controls:
 
 **How do I break and place blocks???**
 
-**bab** - Break a block. Then you have to enter the coordinates of which block you want to break.
+**bab** or **break a block** - Break a block. Then you have to enter the coordinates of which block you want to break.
 
-**pab** - Place a block. Then you have to enter the coordinates of which block you want to place and what type you want to place.
+**pab** or **place a block** - Place a block. Then you have to enter the coordinates of which block you want to place and what type you want to place.
